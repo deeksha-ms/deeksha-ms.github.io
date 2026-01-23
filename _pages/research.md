@@ -7,6 +7,17 @@ author_profile: true
 
 
 <div style="display: flex; flex-direction: column; gap: 20px;">
+
+       <!-- Project 1 -->
+    <div style="display: flex; align-items: center;">
+        <img src="../files/msr.png" alt="Project 1 Icon" style="width: 60px; height: 60px; margin-right: 20px;">
+        <div>
+            <h3 style="margin: 0;">Cognitive Load Estimation Using Brain Foundation Models and Interpretability for BCIs</h3>
+            <p style="margin: 0;">An efficient foundation model pipeline for cognitive load estimation from long-term EEG analysis along with domain-aware, computationally efficient, partition SHAP analysis for neuro-scientific interpretability. Accepted to ICASSP'26</p>
+            <a href="" target="_blank">Coming soon!</a>
+        </div>
+    </div>
+
        <!-- Project 1 -->
     <div style="display: flex; align-items: center;">
         <img src="../files/szxai.png" alt="Project 1 Icon" style="width: 60px; height: 60px; margin-right: 20px;">
