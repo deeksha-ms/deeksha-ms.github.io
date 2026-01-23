@@ -16,6 +16,7 @@ I am a strong proponent of all-rounded growth, holistic life, and mental health 
 
 News
 ====
+- [Jan 2026] Paper from Microsoft Research internship accepted to ICASSP 2026!
 - [Nov 2025] Paper accepted at the Journal of Autism and Developmental Disorders
 - [Jul 2025] Started as the Public Outreach and Membership Officer at Women in MICCAI
 - [May 2025] Started internship at Microsoft Research on brain-computer-interfaces
