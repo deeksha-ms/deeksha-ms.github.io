@@ -18,5 +18,5 @@ News
 ====
 - [Nov 2026] Gave talks at Memorial Sloan Kettering Center and Cornell University
 - [Aug 2026] New preprint available on EEG-PRISM
-- [June 2026] New article in PLOS One on learning with noisy labels
+- [Jun 2026] New article in PLOS One on learning with noisy labels
 - [Jan 2026] Paper from Microsoft Research internship accepted to ICASSP 2026!
